@@ -16322,5 +16322,146 @@
     "lat": 48.8628656,
     "lng": 2.3620448,
     "fetchedAt": "2026-12-06T15:44:59.886Z"
+  },
+  "5180951447095665035:6996586849445476013": {
+    "v": 2,
+    "formattedAddress": "55 Rue des Vinaigriers, 75010 Paris, France",
+    "postalCode": "75010",
+    "locality": "Paris",
+    "features": {
+      "servesCocktails": true,
+      "servesWine": true,
+      "servesBeer": true,
+      "reservable": true,
+      "goodForGroups": true,
+      "goodForChildren": false,
+      "delivery": false,
+      "allowsDogs": true
+    },
+    "placeId": "ChIJi-GuKuRv5kcRrfZdiaveGGE",
+    "types": [
+      "bar",
+      "liquor_store",
+      "restaurant",
+      "food",
+      "store",
+      "point_of_interest",
+      "establishment"
+    ],
+    "primaryType": "bar",
+    "typeLabel": "Bar",
+    "priceLevel": 1,
+    "priceRange": {
+      "startPrice": {
+        "currencyCode": "EUR",
+        "units": "10"
+      },
+      "endPrice": {
+        "currencyCode": "EUR",
+        "units": "20"
+      }
+    },
+    "rating": 4.3,
+    "ratingCount": 127,
+    "mapsUrl": "https://maps.google.com/?cid=6996586849445476013&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "hours": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 15,
+          "minute": 30
+        },
+        "close": {
+          "day": 1,
+          "hour": 2,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 15,
+          "minute": 30
+        },
+        "close": {
+          "day": 2,
+          "hour": 2,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 15,
+          "minute": 30
+        },
+        "close": {
+          "day": 3,
+          "hour": 2,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 15,
+          "minute": 30
+        },
+        "close": {
+          "day": 4,
+          "hour": 2,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 15,
+          "minute": 30
+        },
+        "close": {
+          "day": 5,
+          "hour": 2,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 15,
+          "minute": 30
+        },
+        "close": {
+          "day": 6,
+          "hour": 2,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 15,
+          "minute": 30
+        },
+        "close": {
+          "day": 0,
+          "hour": 2,
+          "minute": 0
+        }
+      }
+    ],
+    "weekdayText": [
+      "lundi: 15:30 – 02:00",
+      "mardi: 15:30 – 02:00",
+      "mercredi: 15:30 – 02:00",
+      "jeudi: 15:30 – 02:00",
+      "vendredi: 15:30 – 02:00",
+      "samedi: 15:30 – 02:00",
+      "dimanche: 15:30 – 02:00"
+    ],
+    "businessStatus": "OPERATIONAL",
+    "lat": 48.8731765,
+    "lng": 2.3596368,
+    "fetchedAt": "2026-12-06T18:08:52.558Z"
   }
 }
