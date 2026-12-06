@@ -42,6 +42,8 @@ jobs:
             git pull --rebase -X theirs origin main
             git push
           fi
+      - name: Version des fichiers (évite les mélanges de cache)
+        run: sed -i "s/?v=dev/?v=${GITHUB_SHA::8}/g" public/index.html
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
