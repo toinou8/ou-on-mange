@@ -24,8 +24,8 @@ jobs:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
         with:
           node-version: 22
       - name: Synchro des listes
@@ -39,6 +39,7 @@ jobs:
           git add public/places.json data/places-cache.json
           if ! git diff --cached --quiet; then
             git commit -m "Synchro des listes"
+            git pull --rebase -X theirs origin main
             git push
           fi
       - uses: actions/configure-pages@v5
