@@ -16463,5 +16463,292 @@
     "lat": 48.8731765,
     "lng": 2.3596368,
     "fetchedAt": "2026-12-06T18:08:52.558Z"
+  },
+  "5180950841957951913:-8620902051971498662": {
+    "v": 2,
+    "formattedAddress": "12 Rue de la Fidélité, 75010 Paris, France",
+    "postalCode": "75010",
+    "locality": "Paris",
+    "features": {
+      "servesVegetarianFood": true,
+      "servesBreakfast": false,
+      "servesBrunch": false,
+      "servesLunch": true,
+      "servesDinner": true,
+      "servesCocktails": true,
+      "servesWine": true,
+      "servesBeer": true,
+      "servesDessert": true,
+      "servesCoffee": true,
+      "outdoorSeating": false,
+      "reservable": true,
+      "goodForGroups": true,
+      "goodForChildren": true,
+      "takeout": false,
+      "delivery": false,
+      "allowsDogs": true,
+      "liveMusic": false
+    },
+    "placeId": "ChIJqSmqRVdv5kcRWn3NXEJnXIg",
+    "types": [
+      "restaurant",
+      "cocktail_bar",
+      "french_restaurant",
+      "european_restaurant",
+      "bar",
+      "family_restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "primaryType": "restaurant",
+    "typeLabel": "Restaurant",
+    "priceLevel": 2,
+    "priceRange": {
+      "startPrice": {
+        "currencyCode": "EUR",
+        "units": "30"
+      },
+      "endPrice": {
+        "currencyCode": "EUR",
+        "units": "40"
+      }
+    },
+    "rating": 4.8,
+    "ratingCount": 24079,
+    "mapsUrl": "https://maps.google.com/?cid=9825842021738052954&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "hours": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 12,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 15,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 0,
+          "hour": 19,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 22,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 12,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 19,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 22,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 12,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 19,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 22,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 12,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 19,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 22,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 12,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 19,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 22,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 12,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 15,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 18,
+          "minute": 30
+        },
+        "close": {
+          "day": 5,
+          "hour": 22,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 12,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 15,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 18,
+          "minute": 30
+        },
+        "close": {
+          "day": 6,
+          "hour": 22,
+          "minute": 30
+        }
+      }
+    ],
+    "weekdayText": [
+      "lundi: 12:00 – 14:30, 19:00 – 22:30",
+      "mardi: 12:00 – 14:30, 19:00 – 22:30",
+      "mercredi: 12:00 – 14:30, 19:00 – 22:30",
+      "jeudi: 12:00 – 14:30, 19:00 – 22:30",
+      "vendredi: 12:00 – 15:00, 18:30 – 22:30",
+      "samedi: 12:00 – 15:00, 18:30 – 22:30",
+      "dimanche: 12:00 – 15:00, 19:00 – 22:30"
+    ],
+    "businessStatus": "OPERATIONAL",
+    "lat": 48.874801399999996,
+    "lng": 2.3566499999999997,
+    "fetchedAt": "2026-12-06T18:10:05.329Z"
+  },
+  "5180950863912355753:2492830598937330075": {
+    "v": 2,
+    "formattedAddress": "3 Rue d'Aguesseau, 92100 Boulogne-Billancourt, France",
+    "postalCode": "92100",
+    "locality": "Boulogne-Billancourt",
+    "features": {
+      "servesVegetarianFood": true,
+      "servesDinner": true,
+      "servesCocktails": true,
+      "servesWine": true,
+      "servesBeer": true,
+      "servesDessert": true,
+      "servesCoffee": true,
+      "outdoorSeating": true,
+      "takeout": true,
+      "delivery": true
+    },
+    "placeId": "ChIJH6RPzm575kcRIkJ9GOSoW2o",
+    "types": [
+      "spanish_restaurant",
+      "european_restaurant",
+      "bar",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "primaryType": "bar",
+    "typeLabel": "Bar",
+    "priceLevel": 2,
+    "priceRange": {
+      "startPrice": {
+        "currencyCode": "EUR",
+        "units": "30"
+      },
+      "endPrice": {
+        "currencyCode": "EUR",
+        "units": "40"
+      }
+    },
+    "rating": 4.1,
+    "ratingCount": 63,
+    "mapsUrl": "https://maps.google.com/?cid=7663904888517902882&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "hours": null,
+    "weekdayText": null,
+    "businessStatus": "CLOSED_PERMANENTLY",
+    "lat": 48.8452431,
+    "lng": 2.2362490999999998,
+    "fetchedAt": "2026-12-06T18:10:05.643Z"
   }
 }
