@@ -1,0 +1,11 @@
+{
+  "name": "ou-on-mange",
+  "private": true,
+  "type": "module",
+  "description": "Suggestions de restaurants et bars à partir de mes listes Google Maps",
+  "engines": { "node": ">=20.12" },
+  "scripts": {
+    "sync": "node scripts/sync.mjs",
+    "start": "node scripts/serve.mjs"
+  }
+}

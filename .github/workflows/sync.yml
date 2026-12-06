@@ -1,0 +1,49 @@
+# Synchronise les listes Google Maps chaque matin et publie l'app sur GitHub Pages.
+name: Synchro et publication
+
+on:
+  schedule:
+    - cron: "0 5 * * *" # tous les jours à 5h UTC
+  workflow_dispatch: # bouton "Run workflow" pour une synchro immédiate
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Synchro des listes
+        run: node scripts/sync.mjs
+        env:
+          GOOGLE_PLACES_API_KEY: ${{ secrets.GOOGLE_PLACES_API_KEY }}
+      - name: Sauvegarde du cache
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add public/places.json data/places-cache.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Synchro des listes"
+            git push
+          fi
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+      - id: deploy
+        uses: actions/deploy-pages@v4

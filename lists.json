@@ -1,0 +1,14 @@
+{
+  "lists": [
+    {
+      "name": "Déjà testés",
+      "status": "tried",
+      "url": "https://maps.app.goo.gl/PesGBgxSfm3orRiy6"
+    },
+    {
+      "name": "À tester",
+      "status": "wishlist",
+      "url": "https://maps.app.goo.gl/py5f7RSNBycV36Bb6"
+    }
+  ]
+}
