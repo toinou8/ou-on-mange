@@ -103,6 +103,22 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .pick .pick-title button { border: 0; background: none; color: #fff; text-decoration: underline; font-size: 0.85rem; }
 @keyframes pop { from { transform: scale(0.94); opacity: 0; } }
 
+.panel { border-top: 1px solid var(--line); padding-top: 10px; }
+.panel summary {
+  cursor: pointer; font-weight: 600; font-size: 0.95rem; list-style: none;
+  display: flex; align-items: center; gap: 8px;
+}
+.panel summary::-webkit-details-marker { display: none; }
+.panel summary::after { content: "▾"; margin-left: auto; color: var(--muted); transition: transform 0.2s; }
+.panel[open] summary::after { transform: rotate(180deg); }
+.pill { background: var(--accent); color: #fff; border-radius: 999px; font-size: 0.75rem; padding: 1px 8px; }
+.groups { display: grid; gap: 12px; margin-top: 12px; }
+.group h3 { margin: 0 0 6px; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); font-weight: 600; }
+.chip .n { color: var(--muted); font-size: 0.78rem; margin-left: 4px; }
+.chip[aria-pressed="true"] .n { color: #d8cfc4; }
+.tags { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 2px; }
+.tag { font-size: 0.75rem; background: var(--bg); border-radius: 6px; padding: 2px 7px; color: var(--muted); }
+
 .empty { text-align: center; color: var(--muted); padding: 32px 0; }
 
 @media (max-width: 480px) {

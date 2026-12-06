@@ -34,10 +34,29 @@
       <div class="chips" id="categories"></div>
     </div>
 
-    <div class="row">
-      <span class="label">Cuisine</span>
-      <select id="cuisine"><option value="">Toutes</option></select>
-    </div>
+    <details class="panel" id="cuisinePanel">
+      <summary>Cuisine <span class="pill" id="cuisineCount" hidden></span></summary>
+      <div id="cuisines" class="groups"></div>
+    </details>
+
+    <details class="panel" id="morePanel">
+      <summary>Plus de filtres <span class="pill" id="moreCount" hidden></span></summary>
+      <div class="groups">
+        <div class="group"><h3>Régime</h3><div class="chips" id="diets"></div></div>
+        <div class="group"><h3>Moment</h3><div class="chips" id="moments"></div></div>
+        <div class="group"><h3>Sur place</h3><div class="chips" id="options"></div></div>
+        <div class="group"><h3>Note Google</h3>
+          <div class="chips" id="ratings">
+            <button type="button" class="chip" data-v="0" aria-pressed="true">Toutes</button>
+            <button type="button" class="chip" data-v="4" aria-pressed="false">★ 4+</button>
+            <button type="button" class="chip" data-v="4.5" aria-pressed="false">★ 4,5+</button>
+          </div>
+        </div>
+        <div class="group"><h3>Quartier / ville</h3>
+          <select id="area"><option value="">Partout</option></select>
+        </div>
+      </div>
+    </details>
 
     <div class="row">
       <span class="label">Prix</span>
@@ -81,6 +100,7 @@
       </div>
       <p class="sub"></p>
       <p class="facts"></p>
+      <div class="tags"></div>
       <p class="note"></p>
       <a class="go" target="_blank" rel="noopener">Ouvrir dans Maps →</a>
     </li>

@@ -104,6 +104,31 @@ function cidToMapsUrl(cid) {
 // 2. Enrichissement via l'API Places (New) — Text Search, mis en cache
 // ---------------------------------------------------------------------------
 
+// Infos pratiques (booléens) utilisées par les filtres de l'app
+const FEATURE_FIELDS = [
+  "servesVegetarianFood",
+  "servesBreakfast",
+  "servesBrunch",
+  "servesLunch",
+  "servesDinner",
+  "servesCocktails",
+  "servesWine",
+  "servesBeer",
+  "servesDessert",
+  "servesCoffee",
+  "outdoorSeating",
+  "reservable",
+  "goodForGroups",
+  "goodForChildren",
+  "takeout",
+  "delivery",
+  "allowsDogs",
+  "liveMusic",
+];
+
+// À incrémenter quand on demande de nouveaux champs : les lieux en cache sont alors re-enrichis
+const CACHE_VERSION = 2;
+
 const FIELD_MASK = [
   "places.id",
   "places.displayName",
@@ -119,6 +144,8 @@ const FIELD_MASK = [
   "places.googleMapsUri",
   "places.regularOpeningHours",
   "places.businessStatus",
+  "places.postalAddress",
+  ...FEATURE_FIELDS.map((f) => `places.${f}`),
 ].join(",");
 
 async function enrich(place) {
@@ -142,8 +169,15 @@ async function enrich(place) {
   if (!res.ok) throw new Error(`Places API ${res.status}: ${await res.text()}`);
   const json = await res.json();
   const g = json.places?.[0];
-  if (!g) return { notFound: true, fetchedAt: new Date().toISOString() };
+  if (!g) return { notFound: true, v: CACHE_VERSION, fetchedAt: new Date().toISOString() };
+  const features = {};
+  for (const f of FEATURE_FIELDS) if (typeof g[f] === "boolean") features[f] = g[f];
   return {
+    v: CACHE_VERSION,
+    formattedAddress: g.formattedAddress ?? null,
+    postalCode: g.postalAddress?.postalCode ?? null,
+    locality: g.postalAddress?.locality ?? null,
+    features,
     placeId: g.id,
     types: g.types ?? [],
     primaryType: g.primaryType ?? null,
@@ -234,10 +268,15 @@ async function main() {
   let pending = 0;
   let quotaHit = false;
   const now = Date.now();
-  for (const place of merged.values()) {
-    const cached = cache[place.key];
-    const stale = !cached || now - Date.parse(cached.fetchedAt) > REFRESH_AFTER_DAYS * 86400e3;
-    if (!API_KEY || !stale) continue;
+  // Priorité : jamais enrichis, puis ancienne version du cache, puis infos trop vieilles
+  const priority = (c) =>
+    !c ? 0 : (c.v ?? 1) < CACHE_VERSION ? 1 : now - Date.parse(c.fetchedAt) > REFRESH_AFTER_DAYS * 86400e3 ? 2 : 3;
+  const queue = [...merged.values()]
+    .map((place) => ({ place, prio: priority(cache[place.key]) }))
+    .filter((x) => x.prio < 3)
+    .sort((a, b) => a.prio - b.prio);
+  for (const { place } of queue) {
+    if (!API_KEY) break;
     if (quotaHit) { pending++; continue; }
     try {
       cache[place.key] = await enrich(place);
@@ -259,7 +298,9 @@ async function main() {
     return {
       id: p.key,
       name: p.name,
-      address: p.address,
+      address: p.address || e.formattedAddress || null,
+      postalCode: e.postalCode ?? p.address?.match(/\b(\d{5})\b/)?.[1] ?? null,
+      locality: e.locality ?? p.address?.match(/\d{5}\s+([^,]+)$/)?.[1]?.trim() ?? null,
       note: p.note,
       status: p.status,
       lists: p.lists,
@@ -275,6 +316,7 @@ async function main() {
       ratingCount: e.ratingCount ?? null,
       hours: e.hours ?? null,
       weekdayText: e.weekdayText ?? null,
+      features: e.features ?? {},
       closed: e.businessStatus === "CLOSED_PERMANENTLY",
     };
   });
