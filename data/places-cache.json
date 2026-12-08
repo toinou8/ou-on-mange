@@ -16171,6 +16171,14 @@
     "fetchedAt": "2026-12-07T16:47:16.189Z"
   },
   "5180949408445178111:-4384690926717428002": {
+    "v": 2,
+    "formattedAddress": "55 bis Quai de Valmy, 75010 Paris, France",
+    "postalCode": "75010",
+    "locality": "Paris",
+    "features": {
+      "takeout": true,
+      "delivery": false
+    },
     "placeId": "ChIJ_yClgQlu5kcR3h4hT9VyJsM",
     "types": [
       "deli",
@@ -16189,6 +16197,18 @@
     "ratingCount": 313,
     "mapsUrl": "https://maps.google.com/?cid=14062053146992123614&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "hours": [
+      {
+        "open": {
+          "day": 1,
+          "hour": 12,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 15,
+          "minute": 0
+        }
+      },
       {
         "open": {
           "day": 2,
@@ -16299,7 +16319,7 @@
       }
     ],
     "weekdayText": [
-      "lundi: Fermé",
+      "lundi: 12:00 – 15:00",
       "mardi: 12:00 – 15:00, 17:00 – 21:00",
       "mercredi: 12:00 – 15:00, 17:00 – 21:00",
       "jeudi: 12:00 – 15:00, 17:00 – 21:00",
@@ -16310,9 +16330,32 @@
     "businessStatus": "OPERATIONAL",
     "lat": 48.8705512,
     "lng": 2.3653716,
-    "fetchedAt": "2026-12-06T15:44:55.754Z"
+    "fetchedAt": "2026-12-08T16:28:32.580Z"
   },
   "5180951289474791545:6672291543195573991": {
+    "v": 2,
+    "formattedAddress": "34 Rue Beaurepaire, 75010 Paris, France",
+    "postalCode": "75010",
+    "locality": "Paris",
+    "features": {
+      "servesVegetarianFood": true,
+      "servesBreakfast": false,
+      "servesBrunch": false,
+      "servesLunch": true,
+      "servesDinner": true,
+      "servesCocktails": true,
+      "servesWine": true,
+      "servesBeer": true,
+      "servesDessert": true,
+      "servesCoffee": true,
+      "outdoorSeating": true,
+      "reservable": true,
+      "goodForChildren": false,
+      "takeout": false,
+      "delivery": false,
+      "allowsDogs": false,
+      "liveMusic": false
+    },
     "placeId": "ChIJeTi_d79v5kcR594Dps69mFw",
     "types": [
       "restaurant",
@@ -16337,9 +16380,27 @@
     "businessStatus": "CLOSED_PERMANENTLY",
     "lat": 48.8714419,
     "lng": 2.3644846999999998,
-    "fetchedAt": "2026-12-06T15:44:56.018Z"
+    "fetchedAt": "2026-12-08T16:28:32.859Z"
   },
   "5180950548794477291:2192241464217126311": {
+    "v": 2,
+    "formattedAddress": "32 Rue Beaurepaire, 75010 Paris, France",
+    "postalCode": "75010",
+    "locality": "Paris",
+    "features": {
+      "servesLunch": true,
+      "servesCocktails": true,
+      "servesWine": true,
+      "servesBeer": true,
+      "servesDessert": true,
+      "outdoorSeating": true,
+      "reservable": true,
+      "goodForGroups": true,
+      "goodForChildren": false,
+      "takeout": true,
+      "allowsDogs": true,
+      "liveMusic": true
+    },
     "placeId": "ChIJ64rCAxNv5kcRp0WLKP9nbB4",
     "types": [
       "cocktail_bar",
@@ -16353,11 +16414,11 @@
     ],
     "primaryType": "cocktail_bar",
     "typeLabel": "Bar à cocktails",
-    "priceLevel": 3,
+    "priceLevel": 2,
     "priceRange": {
       "startPrice": {
         "currencyCode": "EUR",
-        "units": "30"
+        "units": "10"
       },
       "endPrice": {
         "currencyCode": "EUR",
@@ -16365,7 +16426,7 @@
       }
     },
     "rating": 4.7,
-    "ratingCount": 533,
+    "ratingCount": 535,
     "mapsUrl": "https://maps.google.com/?cid=2192241464217126311&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "hours": [
       {
@@ -16453,9 +16514,27 @@
     "businessStatus": "OPERATIONAL",
     "lat": 48.8713765,
     "lng": 2.3644515999999998,
-    "fetchedAt": "2026-12-06T15:44:56.181Z"
+    "fetchedAt": "2026-12-08T16:28:33.064Z"
   },
   "5180951453533679607:-517372790025268802": {
+    "v": 2,
+    "formattedAddress": "23 Rue Beaurepaire, 75010 Paris, France",
+    "postalCode": "75010",
+    "locality": "Paris",
+    "features": {
+      "servesVegetarianFood": false,
+      "servesBreakfast": false,
+      "servesLunch": true,
+      "servesDinner": true,
+      "servesCocktails": false,
+      "servesWine": false,
+      "servesBeer": false,
+      "servesDessert": true,
+      "outdoorSeating": true,
+      "takeout": true,
+      "delivery": true,
+      "liveMusic": false
+    },
     "placeId": "ChIJ9y9rquVv5kcRvlEXSjDs0fg",
     "types": [
       "american_restaurant",
@@ -16478,8 +16557,8 @@
         "units": "20"
       }
     },
-    "rating": 4.3,
-    "ratingCount": 1085,
+    "rating": 4.2,
+    "ratingCount": 1087,
     "mapsUrl": "https://maps.google.com/?cid=17929371283684282814&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "hours": [
       {
@@ -16579,13 +16658,127 @@
     "businessStatus": "OPERATIONAL",
     "lat": 48.871173999999996,
     "lng": 2.364065,
-    "fetchedAt": "2026-12-06T15:44:56.350Z"
+    "fetchedAt": "2026-12-08T16:28:33.275Z"
   },
   "5180951085849569521:-2366038052466560665": {
-    "notFound": true,
-    "fetchedAt": "2026-12-06T15:44:56.534Z"
+    "v": 2,
+    "formattedAddress": "9 Rue Robert Fleury, 75015 Paris, France",
+    "postalCode": "75015",
+    "locality": "Paris",
+    "features": {},
+    "placeId": "ChIJGbzAO01x5kcRnGZlRhaWgVs",
+    "types": [
+      "grocery_store",
+      "food_store",
+      "food",
+      "point_of_interest",
+      "store",
+      "establishment"
+    ],
+    "primaryType": "grocery_store",
+    "typeLabel": "Épicerie",
+    "priceLevel": null,
+    "priceRange": null,
+    "rating": 4.9,
+    "ratingCount": 39,
+    "mapsUrl": "https://maps.google.com/?cid=6593716351861614236&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "hours": [
+      {
+        "open": {
+          "day": 2,
+          "hour": 10,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 17,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 10,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 17,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 10,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 15,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 10,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 17,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 10,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 17,
+          "minute": 0
+        }
+      }
+    ],
+    "weekdayText": [
+      "lundi: Fermé",
+      "mardi: 10:00 – 17:00",
+      "mercredi: 10:00 – 17:00",
+      "jeudi: 10:00 – 15:00",
+      "vendredi: 10:00 – 17:00",
+      "samedi: 10:00 – 17:00",
+      "dimanche: Fermé"
+    ],
+    "businessStatus": "OPERATIONAL",
+    "lat": 48.843540499999996,
+    "lng": 2.3015374,
+    "fetchedAt": "2026-12-08T16:28:33.448Z"
   },
   "5180949419282813669:1181459994265781720": {
+    "v": 2,
+    "formattedAddress": "38 Rue Yves Toudic, 75010 Paris, France",
+    "postalCode": "75010",
+    "locality": "Paris",
+    "features": {
+      "servesBreakfast": false,
+      "servesLunch": true,
+      "servesDinner": true,
+      "servesCocktails": true,
+      "servesWine": true,
+      "servesBeer": true,
+      "servesDessert": true,
+      "servesCoffee": true,
+      "reservable": true,
+      "goodForGroups": true,
+      "goodForChildren": false,
+      "takeout": true,
+      "delivery": true,
+      "liveMusic": false
+    },
     "placeId": "ChIJ5VKeBwxu5kcR2AWM6ppjZRA",
     "types": [
       "restaurant",
@@ -16616,9 +16809,14 @@
     "businessStatus": "CLOSED_PERMANENTLY",
     "lat": 48.8714296,
     "lng": 2.3625183,
-    "fetchedAt": "2026-12-06T15:44:56.687Z"
+    "fetchedAt": "2026-12-08T16:28:33.639Z"
   },
   "5180949418987487231:-1769344816095909900": {
+    "v": 2,
+    "formattedAddress": "Le Mékong",
+    "postalCode": null,
+    "locality": null,
+    "features": {},
     "placeId": "ChIJ1Us5SAYnJTERwAioAbZAxCM",
     "types": [
       "river",
@@ -16637,9 +16835,24 @@
     "businessStatus": null,
     "lat": 16.5304262,
     "lng": 104.7357945,
-    "fetchedAt": "2026-12-06T15:44:56.924Z"
+    "fetchedAt": "2026-12-08T16:28:33.940Z"
   },
   "5180949418987487231:6920955995740057444": {
+    "v": 2,
+    "formattedAddress": "48 Rue de Lancry, 75010 Paris, France",
+    "postalCode": "75010",
+    "locality": "Paris",
+    "features": {
+      "servesBreakfast": false,
+      "servesLunch": true,
+      "servesDinner": true,
+      "servesBeer": true,
+      "servesDessert": true,
+      "outdoorSeating": false,
+      "takeout": true,
+      "delivery": true,
+      "liveMusic": false
+    },
     "placeId": "ChIJ__8D9gtu5kcRZC8yMM8sDGA",
     "types": [
       "taiwanese_restaurant",
@@ -16836,9 +17049,23 @@
     "businessStatus": "OPERATIONAL",
     "lat": 48.8718855,
     "lng": 2.3626481,
-    "fetchedAt": "2026-12-06T15:44:57.075Z"
+    "fetchedAt": "2026-12-08T16:28:34.114Z"
   },
   "5180949418986549203:-7398881313382679780": {
+    "v": 2,
+    "formattedAddress": "50 Rue de Lancry, 75010 Paris, France",
+    "postalCode": "75010",
+    "locality": "Paris",
+    "features": {
+      "servesCocktails": true,
+      "servesWine": true,
+      "servesBeer": true,
+      "outdoorSeating": false,
+      "goodForGroups": true,
+      "goodForChildren": false,
+      "takeout": false,
+      "delivery": false
+    },
     "placeId": "ChIJ06_19Qtu5kcRHLuMfKXkUZk",
     "types": [
       "cocktail_bar",
@@ -16936,14 +17163,19 @@
     "businessStatus": "OPERATIONAL",
     "lat": 48.8719,
     "lng": 2.362679,
-    "fetchedAt": "2026-12-06T15:44:57.276Z"
+    "fetchedAt": "2026-12-08T16:28:34.290Z"
   },
   "5180950665741669455:5977230332763335226": {
+    "v": 2,
+    "formattedAddress": "2/6 Rue Louis Blanc, 75010 Paris, France",
+    "postalCode": "75010",
+    "locality": "Paris",
+    "features": {},
     "placeId": "ChIJlyFJcd9t5kcR2TrpSvdgqB0",
     "types": [
       "gas_station",
-      "point_of_interest",
       "service",
+      "point_of_interest",
       "establishment"
     ],
     "primaryType": "gas_station",
@@ -16974,9 +17206,30 @@
     "businessStatus": "OPERATIONAL",
     "lat": 48.8787266,
     "lng": 2.3698296,
-    "fetchedAt": "2026-12-06T15:44:57.477Z"
+    "fetchedAt": "2026-12-08T16:28:34.515Z"
   },
   "5180949417276727915:-6909662519927154807": {
+    "v": 2,
+    "formattedAddress": "67 Rue de Lancry, 75010 Paris, France",
+    "postalCode": "75010",
+    "locality": "Paris",
+    "features": {
+      "servesBreakfast": false,
+      "servesBrunch": false,
+      "servesLunch": true,
+      "servesDinner": true,
+      "servesCocktails": true,
+      "servesWine": true,
+      "servesBeer": true,
+      "servesDessert": true,
+      "servesCoffee": true,
+      "outdoorSeating": true,
+      "reservable": true,
+      "goodForChildren": false,
+      "takeout": false,
+      "delivery": false,
+      "liveMusic": false
+    },
     "placeId": "ChIJa-ILkAtu5kcRiVfpDYzyG6A",
     "types": [
       "french_restaurant",
@@ -17184,14 +17437,34 @@
     "businessStatus": "OPERATIONAL",
     "lat": 48.8728531,
     "lng": 2.3635186999999998,
-    "fetchedAt": "2026-12-06T15:44:57.669Z"
+    "fetchedAt": "2026-12-08T16:28:34.738Z"
   },
   "5180949417029108285:8712414358381267421": {
+    "v": 2,
+    "formattedAddress": "26 Rue des Vinaigriers, 75010 Paris, France",
+    "postalCode": "75010",
+    "locality": "Paris",
+    "features": {
+      "servesVegetarianFood": false,
+      "servesBrunch": false,
+      "servesLunch": true,
+      "servesDinner": true,
+      "servesCocktails": true,
+      "servesWine": true,
+      "servesBeer": true,
+      "servesDessert": true,
+      "servesCoffee": true,
+      "reservable": true,
+      "goodForGroups": true,
+      "takeout": true,
+      "delivery": false,
+      "liveMusic": false
+    },
     "placeId": "ChIJPYJJgQtu5kcR3QlU17K26Hg",
     "types": [
       "french_restaurant",
-      "european_restaurant",
       "bar",
+      "european_restaurant",
       "restaurant",
       "food",
       "point_of_interest",
@@ -17359,9 +17632,28 @@
     "businessStatus": "OPERATIONAL",
     "lat": 48.8733352,
     "lng": 2.3629446000000005,
-    "fetchedAt": "2026-12-06T15:44:57.899Z"
+    "fetchedAt": "2026-12-08T16:28:34.946Z"
   },
   "5180951173592733313:-5669179132185769961": {
+    "v": 2,
+    "formattedAddress": "28 Rue des Vinaigriers, 75010 Paris, France",
+    "postalCode": "75010",
+    "locality": "Paris",
+    "features": {
+      "servesVegetarianFood": true,
+      "servesBreakfast": true,
+      "servesBrunch": true,
+      "servesLunch": true,
+      "servesCocktails": false,
+      "servesBeer": true,
+      "servesDessert": true,
+      "servesCoffee": true,
+      "outdoorSeating": true,
+      "takeout": true,
+      "delivery": false,
+      "allowsDogs": true,
+      "liveMusic": false
+    },
     "placeId": "ChIJgVajfKRv5kcRF4gCqp0HU7E",
     "types": [
       "cafe",
@@ -17383,7 +17675,7 @@
       }
     },
     "rating": 4.6,
-    "ratingCount": 611,
+    "ratingCount": 612,
     "mapsUrl": "https://maps.google.com/?cid=12777564941523781655&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "hours": [
       {
@@ -17483,9 +17775,27 @@
     "businessStatus": "OPERATIONAL",
     "lat": 48.8732839,
     "lng": 2.3628554999999998,
-    "fetchedAt": "2026-12-06T15:44:58.102Z"
+    "fetchedAt": "2026-12-08T16:28:35.145Z"
   },
   "5180949420822870253:-4348974889689484541": {
+    "v": 2,
+    "formattedAddress": "36 Rue des Vinaigriers, 75010 Paris, France",
+    "postalCode": "75010",
+    "locality": "Paris",
+    "features": {
+      "servesLunch": true,
+      "servesDinner": true,
+      "servesCocktails": true,
+      "servesWine": true,
+      "servesBeer": true,
+      "servesDessert": true,
+      "servesCoffee": true,
+      "goodForGroups": true,
+      "goodForChildren": true,
+      "takeout": false,
+      "delivery": false,
+      "allowsDogs": true
+    },
     "placeId": "ChIJ7bhpYwxu5kcRA_P2MmFWpcM",
     "types": [
       "restaurant",
@@ -17610,9 +17920,32 @@
     "businessStatus": "OPERATIONAL",
     "lat": 48.8732306,
     "lng": 2.3619190999999997,
-    "fetchedAt": "2026-12-06T15:44:58.302Z"
+    "fetchedAt": "2026-12-08T16:28:35.343Z"
   },
   "5180950690127796595:-5299879379649103434": {
+    "v": 2,
+    "formattedAddress": "51 Rue des Vinaigriers, 75010 Paris, France",
+    "postalCode": "75010",
+    "locality": "Paris",
+    "features": {
+      "servesVegetarianFood": true,
+      "servesBreakfast": true,
+      "servesBrunch": false,
+      "servesLunch": true,
+      "servesDinner": true,
+      "servesCocktails": true,
+      "servesWine": true,
+      "servesBeer": true,
+      "servesDessert": true,
+      "servesCoffee": true,
+      "outdoorSeating": true,
+      "reservable": true,
+      "goodForChildren": true,
+      "takeout": true,
+      "delivery": true,
+      "allowsDogs": true,
+      "liveMusic": false
+    },
     "placeId": "ChIJc9nh6zNv5kcRtvmYv8gLc7Y",
     "types": [
       "asian_restaurant",
@@ -17790,9 +18123,32 @@
     "businessStatus": "OPERATIONAL",
     "lat": 48.873159,
     "lng": 2.360054,
-    "fetchedAt": "2026-12-06T15:44:58.498Z"
+    "fetchedAt": "2026-12-08T16:28:35.540Z"
   },
   "5180949420777891233:-3453139815882552868": {
+    "v": 2,
+    "formattedAddress": "42 Rue des Vinaigriers, 75010 Paris, France",
+    "postalCode": "75010",
+    "locality": "Paris",
+    "features": {
+      "servesVegetarianFood": true,
+      "servesBreakfast": false,
+      "servesBrunch": false,
+      "servesLunch": true,
+      "servesDinner": true,
+      "servesCocktails": true,
+      "servesWine": true,
+      "servesBeer": true,
+      "servesDessert": true,
+      "servesCoffee": true,
+      "outdoorSeating": true,
+      "reservable": true,
+      "goodForChildren": false,
+      "takeout": false,
+      "delivery": false,
+      "allowsDogs": true,
+      "liveMusic": false
+    },
     "placeId": "ChIJoWW7YAxu5kcR3AmQCqL7E9A",
     "types": [
       "french_restaurant",
@@ -17817,7 +18173,7 @@
       }
     },
     "rating": 4.7,
-    "ratingCount": 898,
+    "ratingCount": 899,
     "mapsUrl": "https://maps.google.com/?cid=14993604257826998748&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "hours": [
       {
@@ -17989,9 +18345,26 @@
     "businessStatus": "OPERATIONAL",
     "lat": 48.873247299999996,
     "lng": 2.361414,
-    "fetchedAt": "2026-12-06T15:44:58.667Z"
+    "fetchedAt": "2026-12-08T16:28:35.706Z"
   },
   "5180951495471798437:-3029866046050745573": {
+    "v": 2,
+    "formattedAddress": "19 Rue Jean Poulmarch, 75010 Paris, France",
+    "postalCode": "75010",
+    "locality": "Paris",
+    "features": {
+      "servesDinner": true,
+      "servesCocktails": true,
+      "servesWine": true,
+      "servesDessert": true,
+      "servesCoffee": true,
+      "outdoorSeating": true,
+      "reservable": true,
+      "goodForChildren": false,
+      "takeout": false,
+      "delivery": false,
+      "liveMusic": false
+    },
     "placeId": "ChIJpRggbu9v5kcRG8MgUOLA89U",
     "types": [
       "french_restaurant",
@@ -18093,9 +18466,30 @@
     "businessStatus": "OPERATIONAL",
     "lat": 48.872964700000004,
     "lng": 2.3632777,
-    "fetchedAt": "2026-12-06T15:44:58.844Z"
+    "fetchedAt": "2026-12-08T16:28:35.880Z"
   },
   "5180950980491396691:-3599886404987636122": {
+    "v": 2,
+    "formattedAddress": "26 Rue de Chabrol, 75010 Paris, France",
+    "postalCode": "75010",
+    "locality": "Paris",
+    "features": {
+      "servesVegetarianFood": true,
+      "servesBreakfast": true,
+      "servesLunch": true,
+      "servesDinner": true,
+      "servesCocktails": true,
+      "servesBeer": true,
+      "servesDessert": true,
+      "servesCoffee": true,
+      "outdoorSeating": true,
+      "reservable": true,
+      "goodForGroups": true,
+      "goodForChildren": true,
+      "takeout": true,
+      "delivery": true,
+      "liveMusic": true
+    },
     "placeId": "ChIJU8bmhndv5kcRZjb0PmOiCs4",
     "types": [
       "restaurant",
@@ -18126,20 +18520,42 @@
     "businessStatus": "CLOSED_PERMANENTLY",
     "lat": 48.876938499999994,
     "lng": 2.3531915,
-    "fetchedAt": "2026-12-06T15:44:59.057Z"
+    "fetchedAt": "2026-12-08T16:28:36.054Z"
   },
   "5180950755924260625:-3924925505788621800": {
+    "v": 2,
+    "formattedAddress": "15 Rue de l'Échiquier, 75010 Paris, France",
+    "postalCode": "75010",
+    "locality": "Paris",
+    "features": {
+      "servesVegetarianFood": true,
+      "servesBreakfast": false,
+      "servesBrunch": false,
+      "servesLunch": true,
+      "servesDinner": true,
+      "servesCocktails": true,
+      "servesWine": false,
+      "servesBeer": true,
+      "servesDessert": true,
+      "servesCoffee": true,
+      "outdoorSeating": false,
+      "reservable": true,
+      "goodForChildren": true,
+      "takeout": true,
+      "delivery": false,
+      "liveMusic": false
+    },
     "placeId": "ChIJETeoPUNv5kcRGEyZMQzdh8k",
     "types": [
       "french_restaurant",
+      "european_restaurant",
       "dessert_shop",
       "confectionery",
       "food_store",
-      "european_restaurant",
+      "store",
       "restaurant",
       "food",
       "point_of_interest",
-      "store",
       "establishment"
     ],
     "primaryType": "dessert_shop",
@@ -18283,9 +18699,17 @@
     "businessStatus": "OPERATIONAL",
     "lat": 48.871209099999994,
     "lng": 2.3517957,
-    "fetchedAt": "2026-12-06T15:44:59.428Z"
+    "fetchedAt": "2026-12-08T16:28:36.251Z"
   },
   "5180949396016934591:205351009659619057": {
+    "v": 2,
+    "formattedAddress": "39 Rue de Bretagne, 75003 Paris, France",
+    "postalCode": "75003",
+    "locality": "Paris",
+    "features": {
+      "servesBeer": true,
+      "liveMusic": false
+    },
     "placeId": "ChIJF4z0gwZu5kcRmxOUEU2R8Iw",
     "types": [
       "market",
@@ -18307,7 +18731,7 @@
     "businessStatus": "CLOSED_TEMPORARILY",
     "lat": 48.8628656,
     "lng": 2.3620448,
-    "fetchedAt": "2026-12-06T15:44:59.886Z"
+    "fetchedAt": "2026-12-08T16:28:36.561Z"
   },
   "5180951447095665035:6996586849445476013": {
     "v": 2,
