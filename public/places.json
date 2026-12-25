@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T12:14:54.843Z",
+  "generatedAt": "2026-12-25T12:00:29.100Z",
   "lists": [
     {
       "name": "Déjà testés",
@@ -7643,8 +7643,8 @@
       "lists": [
         "Déjà testés"
       ],
-      "lat": 48.8698895,
-      "lng": 2.3529828,
+      "lat": 48.869895799999995,
+      "lng": 2.3529913,
       "mapsUrl": "https://maps.google.com/?cid=5757990521257530600&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
       "types": [
         "fast_food_restaurant",
