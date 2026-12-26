@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T12:00:29.100Z",
+  "generatedAt": "2026-12-26T11:31:55.985Z",
   "lists": [
     {
       "name": "Déjà testés",
@@ -1078,8 +1078,8 @@
         "Déjà testés",
         "À tester"
       ],
-      "lat": 48.8732155,
-      "lng": 2.3631541,
+      "lat": 48.873269699999994,
+      "lng": 2.3631566,
       "mapsUrl": "https://maps.google.com/?cid=10693222615419443201&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
       "types": [
         "fast_food_restaurant",
@@ -17908,8 +17908,8 @@
       "lists": [
         "À tester"
       ],
-      "lat": 48.8732177,
-      "lng": 2.3629857,
+      "lat": 48.873362099999994,
+      "lng": 2.3629352,
       "mapsUrl": "https://maps.google.com/?cid=8712414358381267421&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
       "types": [
         "french_restaurant",
@@ -18254,8 +18254,8 @@
       "lists": [
         "À tester"
       ],
-      "lat": 48.8732328,
-      "lng": 2.36192,
+      "lat": 48.8732306,
+      "lng": 2.3619190999999997,
       "mapsUrl": "https://maps.google.com/?cid=14097769184020067075&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
       "types": [
         "restaurant",
