@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T13:29:15.864Z",
+  "generatedAt": "2027-01-02T12:00:24.346Z",
   "lists": [
     {
       "name": "Déjà testés",
@@ -1078,8 +1078,8 @@
         "Déjà testés",
         "À tester"
       ],
-      "lat": 48.873269699999994,
-      "lng": 2.3631566,
+      "lat": 48.8732155,
+      "lng": 2.3631541,
       "mapsUrl": "https://maps.google.com/?cid=10693222615419443201&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
       "types": [
         "fast_food_restaurant",
@@ -13835,8 +13835,8 @@
       "lists": [
         "À tester"
       ],
-      "lat": 48.8488946,
-      "lng": 2.3487153,
+      "lat": 48.8488937,
+      "lng": 2.3487201,
       "mapsUrl": "https://maps.google.com/?cid=14353477752320305010&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
       "types": [
         "tibetan_restaurant",
@@ -18254,8 +18254,8 @@
       "lists": [
         "À tester"
       ],
-      "lat": 48.8732306,
-      "lng": 2.3619190999999997,
+      "lat": 48.8732328,
+      "lng": 2.36192,
       "mapsUrl": "https://maps.google.com/?cid=14097769184020067075&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
       "types": [
         "restaurant",
